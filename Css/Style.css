@@ -1,0 +1,73 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+}
+
+
+.todo-card {
+  max-width: 480px; 
+  width: 100%;
+  margin: 20px auto;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+
+.meta {
+  display: flex;
+  gap: 8px;
+}
+
+
+.badge {
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+
+.high {
+  background: #ffe5e5;
+}
+
+
+.status {
+  background: #e5f0ff;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap; 
+  gap: 8px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0;
+  list-style: none;
+}
+
+
+.tags li {
+  background: #eee;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+
+@media (max-width: 480px) {
+  .todo-card {
+    border-radius: 0;
+  }
+}
